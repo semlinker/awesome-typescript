@@ -360,6 +360,7 @@
 - [bcherny - json-schema-to-typescript](https://github.com/bcherny/json-schema-to-typescript)
 - [YousefED - typescript-json-schema](https://github.com/YousefED/typescript-json-schema)
 - [tsconfig.json Generator](https://draftkit.co/dev-launch-pack/tsconfig-generator.html) - Free browser tool that generates a ready-to-commit `tsconfig.json` from presets (React+Vite, Next.js, Node, Library) or custom options, including strict-mode flags, JSX, moduleResolution, path aliases, and composite/project references.
+- [JSON to TypeScript Interface Generator](https://myonlinetools.top/tools/json-to-typescript/) - Free, no-login client-side browser tool that converts pasted JSON API payloads locally into nested TypeScript interfaces with union array inference.
 
 #### linter
 
