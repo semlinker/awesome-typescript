@@ -255,6 +255,7 @@
 - [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate)
 - [kamahl19 - react-starter](https://github.com/Kamahl19/react-starter)
 - [jsynowiec - node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate)
+- [JinPen-G - Zelo](https://github.com/JinPen-G/Zelo) - MIT NestJS/React multi-tenant Business OS foundation with RBAC and independently versioned business Cores.
 
 ## TypeScript Design patterns
 
