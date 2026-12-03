@@ -255,6 +255,7 @@
 - [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate)
 - [kamahl19 - react-starter](https://github.com/Kamahl19/react-starter)
 - [jsynowiec - node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate)
+- [wasp-lang - Open SaaS](https://github.com/wasp-lang/open-saas) - Free, open-source full-stack TypeScript SaaS starter built with React, Node.js, Prisma, and Wasp.
 
 ## TypeScript Design patterns
 
