@@ -255,6 +255,7 @@
 - [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate)
 - [kamahl19 - react-starter](https://github.com/Kamahl19/react-starter)
 - [jsynowiec - node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate)
+- [ThreeNativeHQ - threenative-engine](https://github.com/ThreeNativeHQ/threenative-engine) - Three.js game framework in TypeScript for AI coding agents; `pnpm create threenative my-game` scaffolds a starter kit.
 
 ## TypeScript Design patterns
 
