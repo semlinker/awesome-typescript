@@ -415,6 +415,7 @@
 
 * [reflow](https://github.com/valtors/reflow) - SSR-safe responsive toolkit for TypeScript. Breakpoints, container queries, fluid typography, and user preference hooks. Works across React, Vue, Svelte, Solid, Qwik, Preact, Angular, and Lit.
 - [Tura](https://github.com/Tura-AI/tura) - Build agent that uses 80% less token and delivers better results.
+- [fastest-top-10-lines](https://github.com/yangchaoyue618/fastest-top-10-lines) - Find the ten most frequent lines in a large text, byte-exact, in one pass. Zero allocation in the hot loop; 7 MB in ~210 ms on Node 24.
 
 ## TypeScript IDE
 
