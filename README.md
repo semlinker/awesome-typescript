@@ -401,6 +401,7 @@
   - [samchon - nestia](https://github.com/samchon/nestia)
 - [samchon - tgrid](https://github.com/samchon/tgrid)
 - [samchon - mutex-server](https://github.com/samchon/mutex-server)
+- [xgbtxy - base-stock-sentinel-mcp](https://github.com/xgbtxy/base-stock-sentinel-mcp) - TypeScript Cloudflare Workers MCP server for Base B20 tokenized equities due diligence, multiplier drift, and DEX slippage with x402 v2 Base USDC.
 
 ### Utility
 
