@@ -255,6 +255,8 @@
 - [w3tecch - express-typescript-boilerplate](https://github.com/w3tecch/express-typescript-boilerplate)
 - [kamahl19 - react-starter](https://github.com/Kamahl19/react-starter)
 - [jsynowiec - node-typescript-boilerplate](https://github.com/jsynowiec/node-typescript-boilerplate)
+- [sentdm-examples - appointment-reminders](https://github.com/sentdm-examples/appointment-reminders) - Booking portal and admin dashboard with SMS confirmations and reminders, built with Next.js and TypeScript.
+- [sentdm-examples - missed-call-text-back](https://github.com/sentdm-examples/missed-call-text-back) - Missed-call text-back service on the Sent voice and messaging APIs, built with Next.js and TypeScript.
 
 ## TypeScript Design patterns
 
