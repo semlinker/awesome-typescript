@@ -415,6 +415,7 @@
 
 * [reflow](https://github.com/valtors/reflow) - SSR-safe responsive toolkit for TypeScript. Breakpoints, container queries, fluid typography, and user preference hooks. Works across React, Vue, Svelte, Solid, Qwik, Preact, Angular, and Lit.
 - [Tura](https://github.com/Tura-AI/tura) - Build agent that uses 80% less token and delivers better results.
+- [Astreus CLI](https://github.com/astreus-ai/astreus-cli) - Interactive terminal chat for AI agents built with Ink, with streaming responses, file tools, and OpenAI, Anthropic, Gemini, and Ollama support.
 
 ## TypeScript IDE
 
