@@ -409,6 +409,7 @@
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces, with Vue, React, Svelte, Angular, and Vue 2 packages plus Mermaid, KaTeX, syntax highlighting, safe HTML, and SSR support.
 - [JSON to TypeScript](https://nutilz.com/json-to-typescript) - Free online tool that converts JSON objects into TypeScript interfaces and types, no signup required.
 - [Chronera](https://github.com/INTECH-Software-House/chronera-js) - Universal, type-safe date, time, calendar, era, locale, and timezone toolkit with RFC 9557, Temporal ZonedDateTime, and multi-cultural calendar engines.
+- [Astreus](https://github.com/astreus-ai/astreus) - TypeScript AI agent framework for Node.js with persistent memory, RAG, graph workflows, sub-agents, and MCP tools.
 
 ### CLI
 - [capcut-cli](https://github.com/renezander030/capcut-cli)
