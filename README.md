@@ -366,6 +366,7 @@
 - [palantir - tslint](https://github.com/palantir/tslint)
 - [ESLint](https://eslint.org/)
 - [Open Code Review](https://github.com/raye-deng/open-code-review) - AI code quality gate detecting hallucinated packages, phantom dependencies, stale APIs, and AI-specific code defects. MCP Server + CLI + CI/CD.
+- [SlopCodeMonitor TypeScript Benchmark](https://slopcodemonitor.ai/benchmark-language-typescript.html) - Empirical static-analysis benchmark of 1,240+ open-source TypeScript repositories tracking AST review friction, cognitive complexity, and supply-chain dependency risk, with a zero-dependency GitHub Action for pull requests.
 
 ### Ioc
 
