@@ -409,6 +409,7 @@
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces, with Vue, React, Svelte, Angular, and Vue 2 packages plus Mermaid, KaTeX, syntax highlighting, safe HTML, and SSR support.
 - [JSON to TypeScript](https://nutilz.com/json-to-typescript) - Free online tool that converts JSON objects into TypeScript interfaces and types, no signup required.
 - [Chronera](https://github.com/INTECH-Software-House/chronera-js) - Universal, type-safe date, time, calendar, era, locale, and timezone toolkit with RFC 9557, Temporal ZonedDateTime, and multi-cultural calendar engines.
+- [Holosol Adapters](https://github.com/staccDOTsol/holosol-adapters) - MIT TypeScript and Python MCP + x402 USDC micropayment adapter toolkit for zero-API-key Solana and 13-EVM JSON-RPC (`holosol.xyz/mcp`) and 78 Solana DeFi endpoints (`ftl.holosol.xyz/mcp`), supporting MCP, Vercel AI SDK, LangChain, CrewAI, and OpenAI Agents SDK.
 
 ### CLI
 - [capcut-cli](https://github.com/renezander030/capcut-cli)
