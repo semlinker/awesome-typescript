@@ -360,6 +360,7 @@
 - [bcherny - json-schema-to-typescript](https://github.com/bcherny/json-schema-to-typescript)
 - [YousefED - typescript-json-schema](https://github.com/YousefED/typescript-json-schema)
 - [tsconfig.json Generator](https://draftkit.co/dev-launch-pack/tsconfig-generator.html) - Free browser tool that generates a ready-to-commit `tsconfig.json` from presets (React+Vite, Next.js, Node, Library) or custom options, including strict-mode flags, JSX, moduleResolution, path aliases, and composite/project references.
+- [typescript-ignore-blocks](https://github.com/modjolt/typescript-ignore-blocks) - TypeScript 7.0.2 and 6.0.3 with `@ts-ignore-start` / `@ts-ignore-end` for a whole block, and `@ts-ignore TS2345` for one error code. Unofficial build, installed with npm.
 
 #### linter
 
