@@ -409,6 +409,7 @@
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces, with Vue, React, Svelte, Angular, and Vue 2 packages plus Mermaid, KaTeX, syntax highlighting, safe HTML, and SSR support.
 - [JSON to TypeScript](https://nutilz.com/json-to-typescript) - Free online tool that converts JSON objects into TypeScript interfaces and types, no signup required.
 - [Chronera](https://github.com/INTECH-Software-House/chronera-js) - Universal, type-safe date, time, calendar, era, locale, and timezone toolkit with RFC 9557, Temporal ZonedDateTime, and multi-cultural calendar engines.
+- [unicode-font-maps](https://github.com/lengxuehx/unicode-font-maps) - Convert plain text to Unicode styled text (bold, italic, script, fraktur, double-struck and more) and back, with the reserved-hole letters filled from Letterlike Symbols.
 
 ### CLI
 - [capcut-cli](https://github.com/renezander030/capcut-cli)
