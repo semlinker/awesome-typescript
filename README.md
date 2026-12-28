@@ -415,6 +415,7 @@
 
 * [reflow](https://github.com/valtors/reflow) - SSR-safe responsive toolkit for TypeScript. Breakpoints, container queries, fluid typography, and user preference hooks. Works across React, Vue, Svelte, Solid, Qwik, Preact, Angular, and Lit.
 - [Tura](https://github.com/Tura-AI/tura) - Build agent that uses 80% less token and delivers better results.
+- [dot-agents](https://github.com/hidsp/dot-agents) - Single source of truth CLI & SDK to sync rules, skills, and MCP server configs across Claude Code, OpenAI Codex CLI, Cursor, Windsurf, Cline, and GitHub Copilot.
 
 ## TypeScript IDE
 
