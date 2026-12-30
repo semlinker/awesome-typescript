@@ -392,6 +392,7 @@
   - [samchon - safe-typeorm](https://github.com/samchon/safe-typeorm)
 - [RobinBuschmann - sequelize-typescript](https://github.com/RobinBuschmann/sequelize-typescript)
 - [MikroORM](https://github.com/mikro-orm/mikro-orm)
+- [RowFence](https://github.com/NGrey9/rowfence) - Zero-dependency Node.js 24 TypeScript PostgreSQL and Supabase Row-Level Security (RLS) static policy auditor, 4x4 multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator.
 
 ### Server
 
