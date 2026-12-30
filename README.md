@@ -378,6 +378,7 @@
 ### Doc
 
 - [TypeStrong - typedoc](https://github.com/TypeStrong/typedoc)
+- [lang-d - typesnap](https://github.com/lang-d/typesnap) - Zero-dependency local converter turning TypeScript interfaces/enums, JSON Schema, and Zod schemas into editable Word (.docx) specs, 4-sheet Excel matrices, and Mermaid class diagrams.
 
 ### Data Structure
 
